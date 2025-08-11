@@ -1,0 +1,293 @@
+2025-08-07 21:09:20,919 DEBUG cd frappe-bench && python3.10 -m venv env
+2025-08-07 21:09:22,499 DEBUG cd frappe-bench && /Users/limlimom/Frappe_test/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-07 21:09:23,602 DEBUG cd frappe-bench && /Users/limlimom/Frappe_test/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-07 21:09:26,369 LOG Getting frappe
+2025-08-07 21:09:26,369 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-08-07 21:09:34,463 LOG Installing frappe
+2025-08-07 21:09:34,464 DEBUG cd /Users/limlimom/Frappe_test/frappe-bench && /Users/limlimom/Frappe_test/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/limlimom/Frappe_test/frappe-bench/apps/frappe 
+2025-08-07 21:10:56,408 DEBUG cd /Users/limlimom/Frappe_test/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-07 21:11:00,473 DEBUG cd frappe-bench && bench build
+2025-08-07 21:11:00,634 INFO /Users/limlimom/.local/bin/bench build
+2025-08-07 21:11:09,157 LOG setting up backups
+2025-08-07 21:11:09,206 LOG backups were set up
+2025-08-07 21:11:09,206 INFO Bench frappe-bench initialized
+2025-08-07 21:15:42,560 INFO /Users/limlimom/.local/bin/bench new-site client_site --db-type postgres
+2025-08-07 21:21:48,404 INFO /Users/limlimom/.local/bin/bench get-app frappe --branch version-15
+2025-08-07 21:22:04,349 INFO /Users/limlimom/.local/bin/bench --site client_site install-app frappe
+2025-08-07 21:22:11,938 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:22:11,944 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-07 21:23:04,908 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:23:04,912 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-07 21:31:38,967 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:31:38,970 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-07 21:35:29,658 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:35:30,040 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-07 21:35:30,045 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-07 21:35:30,046 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-07 21:35:30,073 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-07 21:40:14,017 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:40:14,378 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-07 21:40:14,378 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-07 21:40:14,379 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-07 21:40:14,403 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-07 21:41:29,734 INFO /Users/limlimom/.local/bin/bench use client_site
+2025-08-07 21:42:14,592 INFO /Users/limlimom/.local/bin/bench start
+2025-08-07 21:42:14,913 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-07 21:42:14,913 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-07 21:42:14,913 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-07 21:42:14,915 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 00:00:02,058 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-08 06:03:44,684 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-08 12:02:47,176 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-08 14:03:44,929 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 14:03:45,303 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 14:03:45,305 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 14:03:45,316 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 14:03:45,325 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 14:38:40,889 INFO /Users/limlimom/.local/bin/bench --site site1.local export-fixtures
+2025-08-08 14:39:16,264 INFO /Users/limlimom/.local/bin/bench --site site1.local export-fixtures
+2025-08-08 14:48:11,125 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 14:48:11,133 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-08 14:48:29,776 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 14:48:30,114 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 14:48:30,115 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 14:48:30,130 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 14:48:30,132 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 16:35:46,902 INFO /Users/limlimom/.local/bin/bench new-app clients_app
+2025-08-08 16:35:46,906 LOG creating new app clients_app
+2025-08-08 16:37:28,996 LOG Installing clients_app
+2025-08-08 16:37:28,997 DEBUG cd /Users/limlimom/Frappe_test/frappe-bench && /Users/limlimom/Frappe_test/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /Users/limlimom/Frappe_test/frappe-bench/apps/clients_app 
+2025-08-08 16:37:34,654 DEBUG bench build --app clients_app
+2025-08-08 16:37:34,795 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 16:37:50,402 INFO /Users/limlimom/.local/bin/bench --site client_site install-app clients_app
+2025-08-08 16:39:21,479 INFO /Users/limlimom/.local/bin/bench --site client_site set-config developer_mode 1
+2025-08-08 16:41:04,635 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 16:44:27,024 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 16:44:27,033 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-08 16:44:42,716 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 16:44:43,089 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 16:44:43,101 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 16:44:43,104 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 16:44:43,107 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 17:04:10,721 INFO /Users/limlimom/.local/bin/bench --site client_site set-config dadata_token a19161d093298defdebf7fea3886de52f1e19d50
+2025-08-08 17:04:33,654 INFO /Users/limlimom/.local/bin/bench --site client_site set-config dadata_secret c26102c2556c0d17694418e6c45905a747c6d007
+2025-08-08 17:04:38,118 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 17:04:54,915 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 17:05:00,556 INFO /Users/limlimom/.local/bin/bench --site client_site migrate
+2025-08-08 17:05:17,712 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:05:18,067 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 17:05:18,068 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 17:05:18,071 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 17:05:18,077 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 17:10:24,471 INFO /Users/limlimom/.local/bin/bench list-sites
+2025-08-08 17:11:21,973 INFO /Users/limlimom/.local/bin/bench list-sites
+2025-08-08 17:12:20,752 INFO /Users/limlimom/.local/bin/bench pip install requests
+2025-08-08 17:12:43,503 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 17:12:50,400 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 17:12:57,091 INFO /Users/limlimom/.local/bin/bench --site client_site migrate
+2025-08-08 17:13:32,367 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 17:14:04,850 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:14:04,857 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-08 17:14:23,275 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:17:15,046 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:19:02,066 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:19:02,404 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 17:19:02,404 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 17:19:02,404 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 17:19:02,412 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 17:21:41,518 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 17:21:41,907 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 17:21:41,908 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 17:21:41,914 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 17:21:41,915 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 17:22:13,433 INFO /Users/limlimom/.local/bin/bench --site client_site serve
+2025-08-08 18:00:01,198 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-08 19:07:32,125 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 19:07:32,530 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 19:07:32,530 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 19:07:32,530 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 19:07:32,530 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 19:18:01,038 INFO /Users/limlimom/.local/bin/bench --site client_site console
+2025-08-08 19:23:17,329 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 19:23:25,103 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 19:23:26,385 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 19:23:59,376 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 19:23:59,745 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 19:23:59,746 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 19:23:59,755 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 19:23:59,755 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 19:34:55,602 INFO /Users/limlimom/.local/bin/bench --site client_site reload-doc clients doctype client
+2025-08-08 19:35:01,503 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 19:35:07,559 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 19:35:22,508 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 19:35:22,820 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 19:35:22,821 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 19:35:22,830 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 19:35:22,845 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 19:41:25,211 INFO /Users/limlimom/.local/bin/bench --site client_site reload-doc clients doctype client
+2025-08-08 19:41:30,580 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 19:41:36,032 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 19:41:43,467 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 19:41:43,791 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 19:41:43,793 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 19:41:43,799 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 19:41:43,801 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 19:46:48,758 INFO /Users/limlimom/.local/bin/bench --site client_site console
+2025-08-08 19:54:06,142 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 19:54:11,180 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 19:54:20,171 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 19:54:20,472 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 19:54:20,478 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 19:54:20,484 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 19:54:20,494 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:04:06,771 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:04:14,271 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:05:02,680 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:05:03,020 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:05:03,021 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:05:03,021 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:05:03,021 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:06:37,109 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:06:45,124 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:07:00,612 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:07:00,899 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:07:00,905 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:07:00,918 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:07:00,923 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:20:28,179 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:20:31,694 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:20:39,648 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:20:39,944 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:20:39,949 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:20:39,958 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:20:39,986 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:23:26,362 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:23:29,298 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:23:34,433 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:23:34,734 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:23:34,734 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:23:34,735 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:23:34,753 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:25:25,804 INFO /Users/limlimom/.local/bin/bench --site client_site console
+2025-08-08 20:38:53,103 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:38:56,169 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:39:04,322 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:39:04,635 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:39:04,636 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:39:04,636 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:39:04,649 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:42:16,182 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:42:20,237 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:42:24,709 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:42:25,000 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:42:25,000 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:42:25,011 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:42:25,029 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:43:36,560 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:43:39,932 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:43:43,501 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:43:43,807 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:43:43,808 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:43:43,811 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:43:43,819 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:45:39,893 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:45:43,972 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:45:53,590 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:45:54,064 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:45:54,082 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:45:54,087 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:45:54,091 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:56:38,967 INFO /Users/limlimom/.local/bin/bench pip install requests
+2025-08-08 20:58:08,094 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 20:58:18,052 INFO /Users/limlimom/.local/bin/bench build
+2025-08-08 20:58:39,615 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 20:59:10,403 INFO /Users/limlimom/.local/bin/bench startё
+2025-08-08 20:59:12,982 INFO /Users/limlimom/.local/bin/bench startё
+2025-08-08 20:59:14,997 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:59:15,292 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:59:15,294 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 20:59:15,313 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:59:15,314 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:59:35,130 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 20:59:40,544 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 20:59:50,352 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 20:59:50,643 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 20:59:50,643 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 20:59:50,649 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 20:59:50,653 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 21:04:04,268 INFO /Users/limlimom/.local/bin/bench build
+2025-08-08 21:04:12,349 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 21:04:17,551 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 21:04:20,459 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 21:04:28,958 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 21:04:29,242 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 21:04:29,250 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 21:04:29,252 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 21:04:29,276 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-08 21:05:17,801 INFO /Users/limlimom/.local/bin/bench build --app clients_app
+2025-08-08 21:05:23,989 INFO /Users/limlimom/.local/bin/bench --site client_site clear-cache
+2025-08-08 21:05:48,621 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-08 21:05:59,726 INFO /Users/limlimom/.local/bin/bench start
+2025-08-08 21:06:00,024 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-08 21:06:00,024 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-08 21:06:00,027 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-08 21:06:00,032 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 00:00:01,996 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-09 12:02:03,667 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-09 16:47:41,113 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 16:47:41,553 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 16:47:41,555 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 16:47:41,558 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 16:47:41,559 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 16:48:27,443 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 16:48:27,786 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 16:48:36,945 INFO /Users/limlimom/.local/bin/bench restart
+2025-08-09 16:48:49,146 INFO /Users/limlimom/.local/bin/bench stop
+2025-08-09 16:51:33,835 INFO /Users/limlimom/.local/bin/bench stop
+2025-08-09 16:52:09,655 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 16:53:30,296 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 16:53:30,658 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 16:53:30,665 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 16:53:30,665 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 16:53:30,678 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 17:03:58,710 INFO /Users/limlimom/.local/bin/bench use client_site
+2025-08-09 17:04:06,377 INFO /Users/limlimom/.local/bin/bench --site client_site migrate
+2025-08-09 17:04:24,503 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:04:24,840 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 17:04:24,844 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 17:04:24,844 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 17:04:24,853 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 17:04:29,206 INFO /Users/limlimom/.local/bin/bench --site client_site migrate
+2025-08-09 17:04:40,896 INFO /Users/limlimom/.local/bin/bench --site client_site clear-website-cache
+2025-08-09 17:04:46,390 INFO /Users/limlimom/.local/bin/bench build --apps clients_app
+2025-08-09 17:05:06,000 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:05:06,301 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 17:05:06,304 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 17:05:06,312 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 17:05:06,316 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 17:07:54,978 INFO /Users/limlimom/.local/bin/bench build --apps clients_app
+2025-08-09 17:07:59,428 INFO /Users/limlimom/.local/bin/bench --site client_site clear-website-cache
+2025-08-09 17:08:03,950 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:08:04,271 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 17:08:04,277 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 17:08:04,287 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 17:08:04,291 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 17:10:36,077 INFO /Users/limlimom/.local/bin/bench build --apps clients_app
+2025-08-09 17:10:39,479 INFO /Users/limlimom/.local/bin/bench --site client_site clear-website-cache
+2025-08-09 17:10:57,833 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:10:57,843 WARNING /Users/limlimom/.local/bin/bench start executed with exit code 1
+2025-08-09 17:11:15,682 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:11:15,967 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 17:11:15,970 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 17:11:15,982 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 17:11:15,987 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 17:26:29,864 INFO /Users/limlimom/.local/bin/bench start
+2025-08-09 17:26:30,212 INFO /Users/limlimom/.local/bin/bench watch
+2025-08-09 17:26:30,215 INFO /Users/limlimom/.local/bin/bench schedule
+2025-08-09 17:26:30,215 INFO /Users/limlimom/.local/bin/bench worker
+2025-08-09 17:26:30,235 INFO /Users/limlimom/.local/bin/bench serve --port 8000
+2025-08-09 18:00:01,311 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-10 00:03:30,795 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-10 12:00:01,392 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-10 18:00:01,213 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup
+2025-08-11 00:00:01,200 INFO /Users/limlimom/.local/bin/bench --verbose --site all backup

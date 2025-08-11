@@ -1,0 +1,9 @@
+2025-08-09 17:08:13,745 ERROR frappe New Exception collected in error log
+Site: client_site
+Form Dict: {'doctype': 'Client', 'name': 'new-client-mixnlnqyus', 'cmd': 'frappe.desk.form.load.getdoc'}
+2025-08-09 17:11:25,972 ERROR frappe New Exception collected in error log
+Site: client_site
+Form Dict: {'doctype': 'Client', 'name': 'new-client-ppqxcrqjvp', 'cmd': 'frappe.desk.form.load.getdoc'}
+2025-08-09 17:26:35,666 ERROR frappe New Exception collected in error log
+Site: client_site
+Form Dict: {'doctype': 'Client', 'name': 'new-client-msbnopotsx', 'cmd': 'frappe.desk.form.load.getdoc'}
